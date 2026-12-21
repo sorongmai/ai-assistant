@@ -1,0 +1,7 @@
+IMPORTANT MERGE STEPS
+1. Merge the supplied files into a fresh Laravel project.
+2. Add the 'gemini' configuration array from config/services.php.snippet into the existing config/services.php return array.
+3. Add the two relationship methods from app/Models/User.php.replacement-note to the existing User model.
+4. Set DB_* and GEMINI_* values in .env (paste your Google AI Studio key from https://aistudio.google.com/apikey into GEMINI_API_KEY).
+5. Run php artisan key:generate, php artisan migrate, php artisan serve.
+6. Keep .env private. Do not upload API keys to GitHub.

@@ -63,7 +63,7 @@ The starter uses Laravel's built-in session authentication with custom Bootstrap
 
 The app sends requests from Laravel's backend (`app/Services/AiService.php`) to the Gemini `generateContent` endpoint using the `x-goog-api-key` header.
 
-To finish setup, merge the `'gemini'` entry from `config/services.php.snippet` into `config/services.php`, then paste your key from https://aistudio.google.com/apikey into `GEMINI_API_KEY` in `.env`. Never place the secret key in frontend code.
+`config/services.php` is already configured for Gemini. Paste your key from https://aistudio.google.com/apikey into `GEMINI_API_KEY` in `.env`. Never place the secret key in frontend code.
 
 ## 5. Main routes
 

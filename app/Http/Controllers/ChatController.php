@@ -27,7 +27,7 @@ class ChatController extends Controller
     {
         $data = $request->validate(['title' => ['nullable', 'string', 'max:120']]);
         $chat = Auth::user()->chats()->create([
-            'title' => $data['title'] ?: 'New conversation',
+            'title' => trim((string) ($data['title'] ?? '')) ?: 'New conversation',
         ]);
 
         return redirect()->route('chat.show', $chat);
